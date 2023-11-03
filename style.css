@@ -8,13 +8,12 @@
 body {
 	padding: 3rem 3rem;
 	background-color: #040c18;
-	width: 100vh;
 }
 
 .header {
+	width: 90vw;
 	display: flex;
 	justify-content: space-between;
-	align-items: center;
 }
 
 .logo {
@@ -25,7 +24,6 @@ body {
 
 .logo h1 {
 	color: white;
-	text-transform: capitalize;
 }
 
 .nav ul {
@@ -35,7 +33,7 @@ body {
 }
 
 .nav ul li {
-	padding: 1rem;
+	padding: 0rem 1rem;
 }
 
 .nav ul li a {
@@ -49,16 +47,24 @@ body {
 }
 
 .img-generator {
-	margin: 3rem 0rem;
-	height: 70vh;
+	margin: 5rem 0rem 5rem;
+	width: 90vw;
 	display: flex;
 	flex-direction: column;
+	align-items: center;
 	gap: 3rem;
 }
 
+.title {
+	display: flex;
+	flex-direction: column;
+	gap: 3rem;
+	align-items: center;
+}
+
 .title h1 {
-	padding-bottom: 3rem;
-	width: 758px;
+	text-align: center;
+	width: 70%;
 	font-size: 50px;
 	font-weight: 800;
 	line-height: 60px;
@@ -69,6 +75,7 @@ body {
 }
 
 .title p {
+	text-align: center;
 	width: 513px;
 	height: 96px;
 	color: #81afdd;
@@ -80,7 +87,7 @@ body {
 	display: flex;
 	justify-content: space-between;
 	padding: 1rem;
-	width: 50vw;
+	width: 40vw;
 	border-radius: 10px;
 	background: #052d56;
 }
@@ -129,4 +136,55 @@ body {
 	outline: none;
 	color: #ae67fa;
 	font-weight: 600;
+}
+
+.generated-img {
+	max-width: 90vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 1.5rem;
+	flex-wrap: wrap;
+}
+
+.generated-img .img-card {
+	background-color: #0c22441e;
+	width: 25%;
+	aspect-ratio: 1/1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+}
+
+.img-card img {
+	border-radius: 7px;
+	width: 100%;
+}
+
+.img-card .download-btn {
+	padding: 0.5rem;
+	background-color: white;
+	border-radius: 100px;
+	position: absolute;
+	bottom: 10px;
+	right: 10px;
+	display: none;
+}
+
+.img-card .download-btn:hover {
+	background-color: rgba(255, 255, 255, 0.4);
+}
+
+.img-card .download-btn img {
+	width: 18px;
+}
+
+.img-card:not(.loading):hover .download-btn {
+	display: flex;
+}
+
+.img-card.loading img {
+	width: 80px;
+	height: 80px;
 }
