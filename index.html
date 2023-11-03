@@ -35,13 +35,19 @@
 					placeholder="Describe what you want to see ..."
 				/>
 				<div class="controls">
-					<select name="" id="" class="img-quantity">
+					<select class="img-quantity">
 						<option value="1">1 Image</option>
 						<option value="2">2 Images</option>
 						<option value="3">3 Images</option>
 						<option value="4" selected>4 Images</option>
 					</select>
-					<button type="submit" class="generate-btn">Generate</button>
+					<button
+						type="submit"
+						class="generate-btn"
+						onclick="handleFormSubmission()"
+					>
+						Generate
+					</button>
 				</div>
 			</form>
 		</section>
@@ -71,5 +77,6 @@
 				/></a>
 			</div>
 		</section>
+		<script src="script.js"></script>
 	</body>
 </html>
