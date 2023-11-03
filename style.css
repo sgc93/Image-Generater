@@ -65,7 +65,7 @@ body {
 .title h1 {
 	text-align: center;
 	width: 70%;
-	font-size: 50px;
+	font-size: 3.1rem;
 	font-weight: 800;
 	line-height: 60px;
 	background: linear-gradient(90deg, #ae67fa 1.84%, #f49867 102.67%);
@@ -86,7 +86,7 @@ body {
 .generate-form {
 	display: flex;
 	justify-content: space-between;
-	padding: 1rem;
+	padding: 0.5rem;
 	width: 40vw;
 	border-radius: 10px;
 	background: #052d56;
@@ -117,6 +117,12 @@ body {
 	line-height: normal;
 }
 
+.generate-form .controls {
+	display: flex;
+	gap: 15px;
+	height: 100%;
+}
+
 .generate-btn {
 	color: white;
 	font-weight: 600;
@@ -130,11 +136,12 @@ body {
 	background: #ff49209f;
 }
 
-.generate-form select {
-	background-color: transparent;
+.generate-form .img-quantity {
+	background: none;
 	border: none;
 	outline: none;
 	color: #ae67fa;
+	font-size: 1rem;
 	font-weight: 600;
 }
 
@@ -187,4 +194,16 @@ body {
 .img-card.loading img {
 	width: 80px;
 	height: 80px;
+}
+
+/* RESPONSIVENESS */
+
+@media screen and(max-width: 760px) {
+	.title h1 {
+		font-size: 1.8rem;
+	}
+
+	.title p {
+		font-size: 1rem;
+	}
 }
