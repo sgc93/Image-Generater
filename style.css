@@ -8,6 +8,7 @@
 body {
 	padding: 3rem 3rem;
 	background-color: #040c18;
+	width: 100vh;
 }
 
 .header {
@@ -52,9 +53,11 @@ body {
 	height: 70vh;
 	display: flex;
 	flex-direction: column;
+	gap: 3rem;
 }
 
 .title h1 {
+	padding-bottom: 3rem;
 	width: 758px;
 	font-size: 50px;
 	font-weight: 800;
@@ -71,4 +74,59 @@ body {
 	color: #81afdd;
 	font-size: 20px;
 	font-weight: 400;
+}
+
+.generate-form {
+	display: flex;
+	justify-content: space-between;
+	padding: 1rem;
+	width: 50vw;
+	border-radius: 10px;
+	background: #052d56;
+}
+
+.generate-form input {
+	width: 60%;
+	background: transparent;
+	border: none;
+	outline: none;
+	padding: 0 3rem 0 0.5rem;
+	border-left: 2px solid #ff4820;
+
+	color: white;
+	font-weight: 600;
+	font-size: 16px;
+}
+
+.generate-form input:focus {
+	border: none;
+	border-left: 2px solid #ff492052;
+	outline: none;
+}
+
+.generate-form input::placeholder {
+	color: #3d6184;
+	font-weight: 600;
+	line-height: normal;
+}
+
+.generate-btn {
+	color: white;
+	font-weight: 600;
+	padding: 0.5rem;
+	border: none;
+	border-radius: 10px;
+	background: #ff4820;
+}
+
+.generate-btn:hover {
+	background: #ff49209f;
+}
+
+.generate-form select {
+	background-color: transparent;
+	border: none;
+	outline: none;
+	color: #ae67fa;
+	font-weight: 600;
 }
